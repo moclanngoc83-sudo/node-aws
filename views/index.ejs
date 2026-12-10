@@ -41,7 +41,7 @@
                 color: #035935;
             }
 
-            /* Thanh tìm kiếm bên phải Menu */
+            /* Thanh tìm kiếm  */
             .nav-search-form {
                 display: flex;
                 align-items: center;
@@ -139,7 +139,7 @@
                 padding: 0 20px;
             }
 
-            /* --- BANNER CHÀO MỪNG NHẸ NHÀNG --- */
+            /* --- BANNER CHÀO MỪNG  --- */
             .hero-banner {
                 background: linear-gradient(135deg, #1b382d 0%, #2d6a4f 60%, #52b788 100%);
                 border-radius: 14px;
@@ -154,7 +154,7 @@
             .hero-banner h1 { margin: 0 0 6px 0; font-size: 24px; }
             .hero-banner p { margin: 0; font-size: 14px; opacity: 0.9; }
 
-            /* --- THANH TAB PHÂN LOẠI (GIỐNG WEBNOVEL / CƠM NGUỘI) --- */
+            /* --- THANH TAB PHÂN LOẠI --- */
             .section-header {
                 display: flex;
                 align-items: center;
@@ -189,7 +189,7 @@
                 border-radius: 3px 3px 0 0;
             }
 
-            /* --- LƯỚI POSTER BÌA TRUYỆN (5 CỘT) --- */
+            /* --- LƯỚI POSTER BÌA TRUYỆN  --- */
             .story-grid {
                 display: grid;
                 grid-template-columns: repeat(5, 1fr);
@@ -207,7 +207,7 @@
                 group: hover;
             }
 
-            /* Khung ảnh bìa tỉ lệ 3:4 đứng */
+            /* Khung ảnh bìa  */
             .book-cover-wrap {
                 position: relative;
                 width: 100%;
@@ -219,7 +219,7 @@
                 background: #1e293b;
             }
 
-            /* Tạo bìa sách 3D tự động theo màu sắc từng thể loại */
+            /* Bìa sách 3D tự động  */
             .book-cover-art {
                 width: 100%;
                 height: 100%;
@@ -231,7 +231,7 @@
                 transition: transform 0.35s ease;
                 position: relative;
             }
-            /* Gáy sách nổi 3D bên trái */
+            /* Gáy sách nổi 3D  */
             .book-cover-art::before {
                 content: "";
                 position: absolute;
@@ -239,7 +239,7 @@
                 background: linear-gradient(90deg, rgba(0,0,0,0.45), rgba(255,255,255,0.15), rgba(0,0,0,0.2));
             }
 
-            /* Các tông màu bìa tự động xoay vòng */
+            /* Các tông màu bìa  */
             .cover-theme-0 { background: linear-gradient(145deg, #0f3d3e 0%, #1d6f5c 60%, #52b788 100%); }
             .cover-theme-1 { background: linear-gradient(145deg, #2b193d 0%, #482880 60%, #7c4dff 100%); }
             .cover-theme-2 { background: linear-gradient(145deg, #4a151b 0%, #8c2732 60%, #d9534f 100%); }
@@ -250,7 +250,7 @@
                 transform: scale(1.06);
             }
 
-            /* Huy hiệu Thể loại góc trên bên phải (Giống Ảnh 3 & 4) */
+            /* Huy hiệu Thể loại góc trên bên phải  */
             .cover-cat-badge {
                 position: absolute;
                 top: 8px;
@@ -268,7 +268,7 @@
                 border: 1px solid rgba(167, 243, 208, 0.3);
             }
 
-            /* Ruy băng trạng thái góc trái (Giống Ảnh 2) */
+            /* Ruy băng trạng thái góc trái  */
             .cover-ribbon {
                 position: absolute;
                 top: 10px;
@@ -399,7 +399,7 @@
                 font-size: 14px;
             }
 
-            /* Bảng Menu xổ xuống nền tối */
+            /* Bảng Menu  */
             .user-menu-box {
                 display: none;
                 position: absolute;
@@ -533,7 +533,7 @@
             </form>
 
             <!-- Phần tài khoản -->
-    <!-- Phần tài khoản dạng Dropdown Avatar (Giống Hình 1, 2, 3) -->
+    <!-- Phần tài khoản  -->
             <div style="display: flex; align-items: center; gap: 15px;">
                 <% if (user) { %>
                     <div class="user-dropdown" id="userDropdown">
@@ -544,7 +544,7 @@
                             <span style="color: #ffffff; font-size: 12px;">▾</span>
                         </div>
 
-                        <!-- Bảng menu xổ xuống -->
+                        <!-- Bảng menu  -->
                         <div class="user-menu-box" id="userMenuBox">
                             <div class="user-menu-header">
                                 <div class="user-avatar-lg"><%= user.username.charAt(0) %></div>
@@ -571,7 +571,7 @@
 
                                 <div class="user-menu-divider"></div>
 
-                                <!-- Nút Xóa Tài Khoản nằm gọn bên trong -->
+                                <!-- Nút Xóa Tài Khoản  -->
                                 <form method="POST" action="/user/delete-own-account" style="margin: 0;" onsubmit="return confirm('Bạn có chắc chắn muốn XÓA TÀI KHOẢN này vĩnh viễn?');">
                                     <button type="submit" class="user-menu-item danger">🗑️ Xóa tài khoản</button>
                                 </form>
@@ -594,7 +594,7 @@
             <!-- Banner giới thiệu -->
             <div class="hero-banner">
                 <div>
-                    <h1>Khám Phá Thế Giới Truyện Chữ</h1>
+                    <h1>Khám Phá Thế Giới Kho Tàng Truyện</h1>
                     <p>Đọc truyện miễn phí, cập nhật chương mới liên tục mỗi ngày.</p>
                 </div>
                 <% if (user && (user.role === 'author' || user.role === 'admin')) { %>
