@@ -594,7 +594,7 @@
             <!-- Banner giới thiệu -->
             <div class="hero-banner">
                 <div>
-                    <h1>Khám Phá Thế Giới Kho Tàng Truyện</h1>
+                    <h1>Khám Phá Thế Giới Truyện Mới Mỗi Ngày</h1>
                     <p>Đọc truyện miễn phí, cập nhật chương mới liên tục mỗi ngày.</p>
                 </div>
                 <% if (user && (user.role === 'author' || user.role === 'admin')) { %>
@@ -628,13 +628,13 @@
                                 <!-- Nhãn Trạng thái góc trên bên phải -->
                                 <span class="cover-cat-badge"><%= story.status || 'Đang cập nhật' %></span>
 
-                                <!-- Bìa sách 3D tự động đổi tông màu -->
+                                <!-- Bìa sách 3D tự động  -->
                                 <div class="book-cover-art cover-theme-<%= index % 5 %>">
                                     <div class="cover-art-title"><%= story.title %></div>
                                     <div class="cover-art-author">✍ <%= story.author_name || 'Tác giả' %></div>
                                 </div>
 
-                                <!-- Nút Đọc ngay hiện khi di chuột -->
+                                <!-- Nút Đọc ngay  -->
                                 <div class="cover-hover-overlay">
                                     <span class="btn-overlay-read">📖 Đọc ngay</span>
                                 </div>
